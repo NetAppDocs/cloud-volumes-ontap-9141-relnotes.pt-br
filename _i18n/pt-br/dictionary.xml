@@ -800,4 +800,9 @@
   <block id="f028fcd0284047124594722c75555ce3" category="section-title">9.14.1 GA (05 de março de 2024)</block>
   <block id="0674c14b73a943e34d8e05afbc0eb71f" category="section-title">9.14.1 RC1 (06 de dezembro de 2023)</block>
   <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">As larguras de banda mostradas na tabela abaixo correspondem aos limites documentados da AWS para cada tipo de instância. Esses limites não correspondem totalmente ao que Cloud Volumes ONTAP pode fornecer. Para o desempenho esperado, consulte <block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>.</block>
+  <block id="729d43cc6f405fe428c5d6d4f1d4c972" category="section-title">9.14.1 P18HF1 (2 de novembro de 2026)</block>
+  <block id="be2d95064c219a51c8b3208a552fa94c" category="paragraph">O patch 9.14.1 P18HF1 já está disponível para o Cloud Volumes ONTAP para todos os provedores de nuvem. Este patch é compatível com ONTAP hotfix para 9.14.1.</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Nos seus sistemas Cloud Volumes ONTAP, o Console pode solicitar que você atualize para este hotfix. No entanto, este hotfix é compatível apenas quando a versão do agente do Console é 4.12.0 ou posterior. Se a versão do agente do Console for anterior a 4.12.0, ignore a solicitação.</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Agente do Console 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
